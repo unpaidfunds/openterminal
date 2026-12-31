@@ -1,6 +1,6 @@
 # Open Terminal
 
-A Bloomberg-style research terminal for the Mac, built only on free public data (Yahoo Finance, SEC EDGAR, ECB, FRED and news RSS). Keyboard-first and dense on purpose: type a ticker and a mnemonic, get a tear sheet.
+A Bloomberg-style research terminal for Mac and Windows, built only on free public data (Yahoo Finance, SEC EDGAR, ECB, FRED and news RSS). Keyboard-first and dense on purpose: type a ticker and a mnemonic, get a tear sheet.
 
 It's a research tool, not a trading app, and nothing in it is investment advice.
 
@@ -29,9 +29,11 @@ It's a research tool, not a trading app, and nothing in it is investment advice.
 
 ## Download
 
-Get `MacOS.zip` from the [latest release](../../releases/latest), unzip it and move **Open Terminal.app** to Applications. It's unsigned, so right-click it and choose Open the first time.
+**Mac** (Apple Silicon): get `MacOS.zip` from the [latest release](../../releases/latest), unzip it and move **Open Terminal.app** to Applications. It's unsigned, so right-click it and choose Open the first time.
 
-Two optional keys unlock a couple of screens. Add them under **SETTINGS** in the app; they're stored only on your Mac.
+**Windows** (10 / 11, 64-bit): download and run [`OpenTerminal-Windows-Setup.exe`](../../releases/download/windows-v1.0.0/OpenTerminal-Windows-Setup.exe). It's unsigned, so choose **More info › Run anyway** the first time. There's also a [no-install version](../../releases/download/windows-v1.0.0/OpenTerminal-Windows.exe).
+
+Two optional keys unlock a couple of screens. Add them under **SETTINGS** in the app; they're stored only on your computer.
 
 - **SEC user agent** (your name and email, no account needed) for `CF` and the SEC cross-check in `FA`
 - **FRED API key** (free) for the US tiles in `ECO`
