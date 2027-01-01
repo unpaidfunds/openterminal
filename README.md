@@ -31,7 +31,7 @@ It's a research tool, not a trading app, and nothing in it is investment advice.
 
 **Mac** (Apple Silicon): get `MacOS.zip` from the [latest release](../../releases/latest), unzip it and move **Open Terminal.app** to Applications. It's unsigned, so right-click it and choose Open the first time.
 
-**Windows** (10 / 11, 64-bit): download and run [`OpenTerminal-Windows-Setup.exe`](../../releases/download/windows-v1.0.0/OpenTerminal-Windows-Setup.exe). It's unsigned, so choose **More info › Run anyway** the first time. There's also a [no-install version](../../releases/download/windows-v1.0.0/OpenTerminal-Windows.exe).
+**Windows** (10 / 11, 64-bit): download and run [`OpenTerminal-Windows-Setup.exe`](../../releases/latest/download/OpenTerminal-Windows-Setup.exe). It's unsigned, so choose **More info › Run anyway** the first time. There's also a [no-install version](../../releases/latest/download/OpenTerminal-Windows.exe).
 
 Two optional keys unlock a couple of screens. Add them under **SETTINGS** in the app; they're stored only on your computer.
 
